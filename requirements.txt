@@ -1,0 +1,7 @@
+streamlit>=1.35
+pandas>=2.0
+plotly>=5.20
+
+# Only needed if you switch the sidebar source to a real link:
+# pymavlink>=2.4.40      # for MAVLink telemetry
+# pyserial>=3.5          # for Serial / JSON telemetry
